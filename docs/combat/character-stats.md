@@ -1,0 +1,33 @@
+*These can be combined into a smaller number of stats that effect individual things, but should probably be implemented as individual variables. They all ranged from -1 to + 1, and are applied as modifiers to formulas.*
+
+- Base Damage
+- Melee Damage Modifier
+- Ranged Damage Modifier
+- Crit Damage Modifier
+- Counterhit Damage Modifier
+- Melee Hitstun - duration hit enemies are unable to act
+- Ranged Hitstun - duration hit enemies are unable to act
+- Projectile Speed
+- Ranged Attack Speed - duration it takes to execute a ranged attack
+- Melee Attack Speed - duration it takes to execute a melee attack
+- Reload Speed
+
+<br>
+
+- Adrenaline Maximum - maximum amount of adrenaline that can be accumulated
+- Adrenaline Decay - rate adrenaline decays over time
+- Adrenaline sight gain - rate adrenaline rises from looking at enemies
+- Adrenaline offense gain - rate adrenaline rises from dealing damage
+- Adrenaline defense gain - rate adrenaline rises from taking damage
+
+<br>
+
+- Damage Resist - reduces incoming damage by a percentage
+- Health - Amount of damage that can be taken to each health bar
+
+<br>
+
+- Move speed
+- Jump force
+- Recall Speed - rate memories can be picked up
+- Fog speed - rate a fog gate can be moved through

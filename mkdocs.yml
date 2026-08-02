@@ -1,0 +1,27 @@
+site_name: Lost Memoriam GDD
+theme:
+  name: material
+  features:
+    - navigation.footer
+  palette:
+    scheme: slate
+nav:
+  - Home: README.md
+  - Core:
+    - Elevator Pitch: ./core/elevator-pitch.md
+    - Design Pillars: ./core/design-pillars.md
+    - Design Goals: ./core/design-goals.md
+    - Core Loops: ./core/core-loops.md
+    - Setting: ./core/setting.md
+    - Themes: ./core/themes.md
+    - Inspirations: ./core/inspirations.md
+    - Memories: ./core/memories.md
+  - Combat:
+    - Adrenaline: ./combat/adrenaline.md
+    - Finger Gun: ./combat/finger-gun.md
+    - Punch: ./combat/punch.md
+    - Character Stats: ./combat/character-stats.md
+    - Trauma: ./combat/trauma.md
+    - Enemies:
+      - Enemies: ./combat/enemies/enemies.md
+    - Encounter Generation: ./combat/encounter-generation.md
