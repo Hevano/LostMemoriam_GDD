@@ -9,4 +9,4 @@ Incoming damage is relatively high i.e. 2-4 hits will deplete a healthbar. If ba
 
 ## Trauma
 
-Each trauma is a temporary [stat](./character-stats.md) debuff that lasts until the player dies, or rests at a [rest stop](../exploration/rooms/rest-stops.md). Removing a trauma through rest grants a permenant [stat](./character-stats.md) buff. *Note: this posses a risk that players will want to grind these buffs. This is mitigated by [encounter generation](./encounter-generation.md) and the deadline, but we will need to be mindful of this.*
+Each trauma is a temporary [stat penalty](./character-stats.md#stat-bonuses-and-penalties) that lasts until the player dies, or rests at a [rest stop](../exploration/rooms/rest-stops.md). Removing a trauma through rest grants a permenant [stat boost](./character-stats.md#stat-bonuses-and-penalties). *Note: this posses a risk that players will want to grind these buffs. This is mitigated by [encounter generation](./encounter-generation.md) and the deadline, but we will need to be mindful of this.*

@@ -1,0 +1,3 @@
+- Not populated with any enemies, items, or memories
+- Connects to one or more other rooms
+- Provide a bit of reprieve for pacing

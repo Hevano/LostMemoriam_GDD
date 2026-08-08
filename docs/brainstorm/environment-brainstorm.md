@@ -1,0 +1,14 @@
+- Silent hilly small town
+- https://www.reddit.com/r/abandoned
+- Non euclidean stuff invading in
+- Liminal spaces?
+- Field of umbrellas, open when you walk over one of them
+- Shadows from objects that aren't in the scene (plato's cave)
+- Eyes peering out from the dark
+- Vortex cloud formations
+- Lights on in houses that turn off when you approach
+- Ghostly apparitions walking passed
+- Chains attached to the ground, extending up infinitely into the sky
+- That crazy hallway from 2001 space odyssey / interstellar 
+- Hedge maze like in the shining
+- bottom of a pool, surface of the water looks silvery and reflective, caustics shine and dance on the floor

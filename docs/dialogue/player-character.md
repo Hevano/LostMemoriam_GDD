@@ -1,0 +1,1 @@
+Silent protagonist, blank avator for the player to express themselves through.

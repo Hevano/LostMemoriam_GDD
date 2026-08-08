@@ -1,0 +1,3 @@
+- Memories can randomly spawn when an arena is populated, but there can also be fixed spawnpoints in certain rooms for certain memories
+	- This allows us to tie a memory to a location if it makes narrative sense
+- Memories are picked up like powerups in packman, walk into them and feel you your absorbing them.

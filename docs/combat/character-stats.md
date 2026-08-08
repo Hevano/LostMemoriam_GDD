@@ -31,3 +31,14 @@
 - Jump force
 - Recall Speed - rate memories can be picked up
 - Fog speed - rate a fog gate can be moved through
+
+## Stat Bonuses And Penalties
+
+The player can recieve permenant stat bonuses as a reward for [memory deduction](../dialogue/memory-deduction.md). Each stat boost should raise a stat by a noticeable amount, while still falling within a reasonable range. Stat bonuses are also granted from healing [trauma](../combat/trauma.md).  
+
+The player can also receive stat penalties while under the effect of a trauma condition.
+
+Experiment with the following:
+
+- Should stat bonuses have diminishing returns?
+- What is an appropriate minimum value for each stat?

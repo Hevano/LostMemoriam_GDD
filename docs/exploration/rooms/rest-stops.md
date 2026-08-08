@@ -1,0 +1,5 @@
+- Respawn points
+- Allows for rest, which recovers health and clears trauma
+- Some start off "locked", which means consumable reprieve items need to be spent to rest at them
+- If the appropriate key item is found, regular resting can be 'unlocked'
+- NPCs spawn randomly in rest stops, with each NPC having a few spots they prefer

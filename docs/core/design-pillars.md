@@ -4,7 +4,7 @@ All game elements should have some sort of metaphysical or symbolic connection t
 
 ## The World is Dynamic, Reactive, and Evolving
 
-The game changes based on the actions the player takes, and how much progress they have made towards their goal. Example: Giving an NPC memories changes their dialogue or unlocks new conversation options. 
+The game changes based on the actions the player takes, and how much progress they have made towards their goal. Example: Returning a memory to it's owner changes their dialogue or unlocks new conversation options. 
 
 ## Combat is Risky but Rewarding
 

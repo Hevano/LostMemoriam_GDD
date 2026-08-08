@@ -1,0 +1,38 @@
+- Brush with mortality
+	- Executes enemies on low HP percentage
+- Violent Solution
+  - Adds bloodborne health recovery
+- Bloody good time
+- Pressure Cooker
+- Crumble under pressure
+- Love unrequited
+  - Target enemy, gain bonus adrenaline from them, ends when they hit you, or if you hit them
+- Cast as the villain
+- Bitter farewell
+- perfect is the enemy of the good: "increased damage from criticals, but heal from non-criticals"
+- Thrill of Being Known
+- Brief Stardom
+	- bebop beam then a debuff
+- Ego Challenge
+- Regrettable Outburst
+- Pang of Guilt
+- Beautiful Breakdown
+- Clash of ideals
+- Swallow Bitter Tears
+- String of Disasters
+- Perpetuate violence
+- Bring to the Brink
+- Trauma Bond
+- Cast Away Hope
+- Unfamiliar Reflection
+	- Parries + Reflects damage
+- Thrown to the wolves
+- Restless Night
+- Blaze the Trail: Dash past enemies and leave a fiery trail
+- Stonewall
+- Caution to the wind
+- Instant Connection
+- Sudden Absence
+- Unwelcome Ordeal
+- Show of Force
+- Total Moonshot

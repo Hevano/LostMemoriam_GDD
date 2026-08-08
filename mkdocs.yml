@@ -5,23 +5,55 @@ theme:
     - navigation.footer
   palette:
     scheme: slate
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: ['docs']
+      check_paths: true
 nav:
   - Home: README.md
   - Core:
     - Elevator Pitch: ./core/elevator-pitch.md
     - Design Pillars: ./core/design-pillars.md
     - Design Goals: ./core/design-goals.md
-    - Core Loops: ./core/core-loops.md
+    - Gameplay Loops: ./core/gameplay-loops.md
+    - Gameplay Verbs: ./core/gameplay-verbs.md
     - Setting: ./core/setting.md
     - Themes: ./core/themes.md
     - Inspirations: ./core/inspirations.md
+    - Moodboard: ./core/mood-board.md
     - Memories: ./core/memories.md
+    - Victory Condition: ./core/victory-condition.md
   - Combat:
     - Adrenaline: ./combat/adrenaline.md
     - Finger Gun: ./combat/finger-gun.md
     - Punch: ./combat/punch.md
+    - Casting Spells: ./combat/casting-spells.md
     - Character Stats: ./combat/character-stats.md
     - Trauma: ./combat/trauma.md
+    - Death: ./combat/death.md
     - Enemies:
       - Enemies: ./combat/enemies/enemies.md
     - Encounter Generation: ./combat/encounter-generation.md
+  - Exploration:
+    - Memory Collection: ./exploration/memory-collection.md
+    - Fog Gates: ./exploration/fog-gates.md
+    - Rooms: 
+      - Combat Arenas: ./exploration/rooms/arenas.md
+      - Hallways: ./exploration/rooms/hallways.md
+      - Rest Stops: ./exploration/rooms/rest-stops.md
+      - Voids: ./exploration/rooms/void.md
+    - Character Spawn Rotation: ./exploration/character-spawn-rotation.md
+    - Mental Map: ./exploration/mental-map.md
+  - Dialogue:
+    - Player Character: ./dialogue/player-character.md
+    - Non-Player Characters: ./dialogue/npcs/npcs.md
+    - Conversations: ./dialogue/conversations.md
+    - Memory Deduction: ./dialogue/memory-deduction.md
+    - Affinity: ./dialogue/affinity.md
+  - Brainstorm:
+    - Memory Brainstorm: ./brainstorm/memory-brainstorm.md
+    - Environment Brainstorm: ./brainstorm/environment-brainstorm.md
+    - Character Brainstorm: ./brainstorm/character-brainstorm.md
