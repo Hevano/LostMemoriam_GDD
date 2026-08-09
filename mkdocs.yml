@@ -39,6 +39,7 @@ nav:
     - Encounter Generation: ./combat/encounter-generation.md
   - Exploration:
     - Memory Collection: ./exploration/memory-collection.md
+    - Items: ./exploration/items.md
     - Fog Gates: ./exploration/fog-gates.md
     - Rooms: 
       - Combat Arenas: ./exploration/rooms/arenas.md
@@ -47,6 +48,7 @@ nav:
       - Voids: ./exploration/rooms/void.md
     - Character Spawn Rotation: ./exploration/character-spawn-rotation.md
     - Mental Map: ./exploration/mental-map.md
+    - Conditional Props: ./exploration/conditional-props.md
   - Dialogue:
     - Player Character: ./dialogue/player-character.md
     - Non-Player Characters: ./dialogue/npcs/npcs.md

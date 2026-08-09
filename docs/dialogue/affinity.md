@@ -11,4 +11,4 @@ Affinity tracks the player's connection to a particular NPC. The player has a se
 
 ## Gaining Affinity
 
-Returning a memory to an NPC through [memory deduction](./memory-deduction.md) raises affinity by one level. Certain special dialogue options in [converations](conversations.md) can raise or lower affinity by one level.
+Returning a memory to an NPC through [memory deduction](./memory-deduction.md) raises affinity by one level. Certain special dialogue options in [converations](conversations.md) can raise or lower affinity by one level. Offering temporary repreive items also raises affinity by one level.

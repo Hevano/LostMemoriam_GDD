@@ -22,6 +22,10 @@ Small american town, choked by fog, filled with urban and industrial decay. As t
 
 Man-made environments, especially places associated with passage or temporary use. In such imagery, the absence of people, activity, or context normally expected in a setting can make familiar places appear uncanny or surreal and may evoke nostalgia, sadness, comfort, or unease.
 
+### Bloodborne
+
+As the player raises their insight, certain aspects of the environment change or become visible where they were previously hidden.
+
 ## Gameplay
 
 ### Boomer Shooters (Genre)

@@ -1,3 +1,3 @@
-While holding at least one memory, the player has access to a "Mental map" that shows all rooms they have already been to. Additional information is displayed on the mental map based on the player's [affinity level](../dialogue/affinity.md) with various NPCs.
+While holding at least one [memory](../core/memories.md), the player has access to a "Mental map" that shows all rooms they have already been to. Additional information is displayed on the mental map based on the player's [affinity level](../dialogue/affinity.md) with various NPCs.
 
 The mental map also marks the location where a player last died. Since the player drops all memories when they die, they will need to accquire a new memory to unlock this information, or navigate back to where they died without the help of the map. 

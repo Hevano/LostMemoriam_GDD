@@ -1,3 +1,5 @@
+Arenas are rooms populated with [enemies](../../combat/enemies/enemies.md), where [memories](../../core/memories.md) and [items](../items.md) can be collected.
+
 - Commonly contain combat encounters, though not guaranteed
 - Can contain items or memories, which can be picked up during or after combat
 - There are some fixed item/memory placements, but there are also random drops that have a chance to refresh after a room is restocked

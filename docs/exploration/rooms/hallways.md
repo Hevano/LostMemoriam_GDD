@@ -1,3 +1,4 @@
 - Not populated with any enemies, items, or memories
 - Connects to one or more other rooms
-- Provide a bit of reprieve for pacing
+- Helps pacing by giving the player a more calm space to explore
+- Takes the most inspiration from [liminal spaces](../../core/inspirations.md#liminal-spaces-concept)
