@@ -1,6 +1,6 @@
 ## Health Bars
 
-The player has 3 health bars. When one health bar is depleted, they receive a trauma. Damage from one health bar does not transfer over to another, so a powerful attack can do at most 1 health bar of damage. If all 3 health bars are depleted, player dies and respawns at the last [rest stop](../exploration/rooms/rest-stops.md). 
+The player has 3 health bars. When one health bar is depleted (by damage taken from enemies), they receive a trauma. Damage from one health bar does not transfer over to another, so a powerful attack can do at most 1 health bar of damage. If all 3 health bars are depleted, player dies and respawns at the last [rest stop](../exploration/rooms/rest-stops.md). 
 
 Resting at a [rest stop](../exploration/rooms/rest-stops.md) refills all health bars.
 

@@ -4,9 +4,14 @@
 
 The game should contain 10 hours of content, without feeling bloated or repetitive. 
 
-### Cohesive Graphics
+### Invoke Emotions
 
-The low-fidelity artstyle / PSX aesthetic will reduce the workload of graphics and art assets, but we should still strive to create an aesthetically cohesive experience that is able to draw our taget audience in based on first impressions.
+The game should invoke the following emotions in the player:
+
+- Melancholy
+- Wonder
+- Unease
+- Desperation
 
 ## Combat Goals
 
@@ -19,13 +24,24 @@ Players don't just gain power by interacting with the game systems, they become 
 - Enemy Knowledge: Knowing how the enemies act/react
 - Spatial Awareness: Navigate the world without the help of the map
 
-### Hunter / Hunted Dynamic
+### Blend of Desperate Survival and Power Fantasy
 
-When the player is low on memories, lacks upgrades from the [trauma system](../combat/trauma.md), or is in an arena that has a high stored [adrenaline](../combat/adrenaline.md) score, they should feel like they are being hunted by the enemies. On the other hand, if they have a lot of memories available to them and have unlocked a few upgrades, they are able to indulge in a moment of power fantasy and easily dispatch enemies that previously gave them a hard time. Hunting down all enemies in an arena should feel like a rewarding payoff for the struggle to reach this point.
+At all points in the game, the player has a chance to be thrown into an encounter that either has them on the back foot and fighting for survival, or feeling supremely powerful. The player can be in a weak or a strong state when entering an arena, due to accumulated adrenaline, high health reserves, upgrades, etc. Combat encounters come in a range of difficulty, influenced by the number of times the player has entered the same room, and their overall progress to the end of the game.  
+
+These two variables mix to create 3 possible scenarios:
+
+||Player Weak|Player Strong|
+|---|---|---|
+|**Mild Encounter**|Fair Fight|Power Fantasy|
+|**Difficult Encounter**|Desperate Survival|Fair Fight|
+
+In the Desperate Survival Scenario, they should feel like they are being hunted by the enemies and escaping the room with their life should feel like a victory.  
+
+In the Power Fantasy Scenario, hunting down all enemies in an arena should feel like a rewarding payoff for the struggle to reach this point.
 
 ### Intimidating Enemy Behaviour
 
-The enemy AI should be tuned to feel intimidating and overwhelming, while still remaining reasonable fair. Some strategies to acheive this could be:
+The enemy AI should be tuned to feel intimidating and overwhelming, while still remaining reasonable fair. Some strategies to achieve this could be:
 
 - Only a limited number of enemies should be able to attack the player at one time
 - Enemies should be trying to surround the player, as their primary function is to be an obstacle to exploration
@@ -39,6 +55,11 @@ The enemy AI should be tuned to feel intimidating and overwhelming, while still 
 
 ## Exploration Goals
 
+### Interesting, Novel Environments
+
+Walking through a room should be an interesting experience, regardless of the enemies or rewards found within. We should aim to create moments where the player is marvelling at the twisted, warped reality they find themselves in.
+
+
 ### Maze-like but not Incomprehensible
 
 Rooms should be different enough that the player is able to tell them apart, and distinctly remember what rooms they've recently travelled through. Understanding the map layout should be a challenge, but feasible within the time it takes to complete the game.
@@ -49,13 +70,27 @@ Rooms should be different enough that the player is able to tell them apart, and
 
 Players should connect with the experiences or personality of at least one the of the npcs. Barring that, each player should find at least one NPC engaging enough to want to learn more about them. Ideally, they should be relatable but flawed.
 
-### Understandable NPCs
+### NPCs are Well Defined and Predictable
 
-Players need to be able to make accurate predictions about the NPCs, in order to tell which [memory belongs to who](../dialogue/npcs/npcs.md#memory-owners). To make this acheiveable:
+Players need to be able to make accurate predictions about the NPCs, in order to tell which [memory belongs to whom](../dialogue/npcs/npcs.md#memory-owners). To make this achievable:
 
 - Each character should be different from the rest of the cast along a couple of the above dimensions in order to feel unique
 - Characters should fall into commonly used archetypes, 66% tropes, 33% depth
 
 ### Compelling Mystery
 
-The game should encourage the player to ponder a few big questions about it's narrative and setting, answer a few of them, but not over explain.
+The game should encourage the player to ponder a few big questions about its narrative and setting, answer a few of them, but not over explain.
+
+### Environmental Storytelling
+
+Each room should tell a small story about one of the characters, or about the events of the game itself.
+
+## Art Goals
+
+### Cohesive Graphics
+
+The low-fidelity art style / PSX aesthetic will reduce the workload of graphics and art assets, but we should still strive to create an aesthetically cohesive experience that is able to attract our target audience based on first impressions.
+
+### Moody but Discernable
+
+Game environment should feature fog, shadow, and darkness, but not challenge the player's ability to see important details in the environment. Anything important should be clearly visible.

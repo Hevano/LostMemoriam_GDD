@@ -2,9 +2,9 @@
 
 ## Memory Spawns
 
-Memories have a chance to spawn when an encounter is [generated or cleared](../combat/encounter-generation.md). The set of memories that can spawn in a specific room is configurable, so we can tie one or more memories to a specific location for narrative reasons. For example, we can set a room to only spawn memories owned by a specific character.
+Memories have a chance to spawn when an encounter is [generated or cleared](../combat/encounter-generation.md). The set of memories that can spawn in a specific room is configurable, so we can tie one or more memories to a specific location for narrative reasons. For example, we can set a room to only spawn memories owned by a specific character. Once a memory has been collected, it is excluded from the set of memories that can spawn.
 
-Once a memory has been collected, it is excluded from the set of memories that can spawn.
+Memories that spawn when an encounter is generated are placed randomly in one of 10 drop locations placed in the [arena](../exploration/rooms/arenas.md). Memories that spawn when an encounter is cleared are dropped from the last enemy to be killed.
 
 Memories can also be hand-placed for pacing reasons (immediately after the tutorial, for example). If a memory spawns and is collected while an identical hand-placed memory exists in the world, that hand-placed memory is randomly swapped with another from the list of all memories.
 

@@ -2,3 +2,4 @@
 - Connects to one or more other rooms
 - Helps pacing by giving the player a more calm space to explore
 - Takes the most inspiration from [liminal spaces](../../core/inspirations.md#liminal-spaces-concept)
+- Since hallways are small, short to explore, and have little content, we should create a small set of them and reuse them frequently

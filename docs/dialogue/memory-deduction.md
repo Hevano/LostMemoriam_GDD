@@ -6,4 +6,4 @@
 
 ## Successful Deduction
 
-Returning a memory to the correct NPC will grant a unique dialogue line for each memory, grant the player a permenant [stat bonus](../combat/character-stats.md#stat-bonuses-and-penalties)
+Returning a memory to the correct NPC will grant a unique dialogue line for each memory, and grant the player a permanent [stat bonus](../combat/character-stats.md#stat-bonuses-and-penalties).

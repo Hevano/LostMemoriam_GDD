@@ -14,6 +14,6 @@ Almost all enemies have a weak spot (typically the head) that deals 1.5x damage 
 
 While in the reload animation, the player can cancel out of the animation by punching or casting a spell. If the animation sooner than halfway through, the shots are not reloaded, otherwise the reload still takes effect.
 
-## Last Round Bonus Damage
+## Last Shot Bonus Damage
 
 The last round in the chamber deals an additional 1.5x damage to increase the chances of killing an enemy just as you run out of shots.

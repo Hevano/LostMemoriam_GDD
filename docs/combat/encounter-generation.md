@@ -18,13 +18,13 @@ A room's stored [adrenaline](../combat/adrenaline.md), or the amount of adrenali
 
 ## Clearing an Encounter
 
-If a player eliminates all enemies in a room, that encounter is considered "cleared".
+If a player eliminates all enemies in a room (and there are no enemies waiting to be spawned), that encounter is considered "cleared".
 
 ## Exit Conditions
 
-Combat encounters are listed in a fixed order, and once populated, an encounter remains until it's configurable completion condition has been met. This will allow us to design
+Combat encounters are listed in a fixed order, and once populated, an encounter remains until it's configurable completion condition has been met. This will allow us to customize the way in which the difficulty increases over time.
 
-Examples of completion conditions are:
+Examples of exit conditions are:
 
 - Encounter fully Cleared (the player has eliminated all enemies)
 - Encounter spawned once (the player has entered the room once)
@@ -34,7 +34,6 @@ Examples of completion conditions are:
 - CompositeAnd (contains 2 or more sub-completion criteria, and both have to be satisfied to progress)
 - CompositeOr (contains 2 or more sub-completion criteria, and either can be satisfied to progress)
 - Permenant (This encounter will never be considered completed)
-
 
 ## Fleeing and Returning
 

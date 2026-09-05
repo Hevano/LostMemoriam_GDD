@@ -1,2 +1,3 @@
 - A void room is a room filled with only fog. If the player ventures into the fog, there is a script that gradually turns them around as they travel deeper until they're headed back towards the door.
 - These can be used in place of rooms that haven't been designed yet, to signify the border of the map, or (if we are getting really crazy), some rooms can be replaced with voids later in the game to signify the memory is being wiped away.
+- They can also give the impression that the map is bigger than it actually is.

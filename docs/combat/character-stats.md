@@ -5,6 +5,7 @@
 - Ranged Damage Modifier
 - Crit Damage Modifier
 - Counterhit Damage Modifier
+- Spell Damage Modifier
 - Melee Hitstun - duration hit enemies are unable to act
 - Ranged Hitstun - duration hit enemies are unable to act
 - Projectile Speed
@@ -13,6 +14,7 @@
 - Reload Speed
 
 <br>
+
 
 - Adrenaline Maximum - maximum amount of adrenaline that can be accumulated
 - Adrenaline Decay - rate adrenaline decays over time

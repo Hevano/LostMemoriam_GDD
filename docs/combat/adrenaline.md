@@ -1,3 +1,8 @@
+[Melee](punch.md) and [ranged](./finger-gun.md) damage directly scales with the accumulated adrenaline, so a player with no adrenaline will do much less damage compared to when they have maximum adrenaline.
+
+The higher your adrenaline, the slower you enter [fog gates](../exploration/fog-gates.md) and [pick up new memories](../exploration/memory-collection.md).
+
+
 ## Gaining Adrenaline
 
 Certain actions raise adrenaline:
@@ -9,15 +14,9 @@ Certain actions raise adrenaline:
 
 Adrenaline passively decays over time.
 
-## Adrenaline's Effect
-
-[Melee](punch.md) and [ranged](./finger-gun.md) damage directly scales with the accumulated adrenaline, so a player with no adrenaline will do much less damage compared to when they have maximum adrenaline.
-
-The higher your adrenaline, the slower you enter fog gates and pickup memories.
-
 ## Spending Adrenaline
 
-Adrenaline is spent to cast spells.
+Adrenaline is spent to cast spells. It is also drained when [pick up new memories](../exploration/memory-collection.md) and traversing [fog gates](../exploration/fog-gates.md).
 
 ## Adrenaline Tracking
 
