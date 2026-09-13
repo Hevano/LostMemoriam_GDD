@@ -35,7 +35,8 @@ nav:
     - Trauma: ./combat/trauma.md
     - Death: ./combat/death.md
     - Enemies:
-      - Enemies: ./combat/enemies/enemies.md
+      - Enemies: ./combat/enemies/enemy-basics.md
+      - Enemy AI: ./combat/enemies/enemy-ai.md
     - Encounter Generation: ./combat/encounter-generation.md
   - Exploration:
     - Memory Collection: ./exploration/memory-collection.md

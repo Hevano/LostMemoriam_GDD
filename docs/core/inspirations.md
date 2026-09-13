@@ -32,7 +32,7 @@ As the player raises their insight, certain aspects of the environment change or
 
 Fight a variety of enemies in a series of different arenas, often connected in a maze-like arrangement. Advancement comes in the form of finding new weapons in the environment. Health is a vital resource to be managed.
 
-#### Darks Souls 1
+### Darks Souls 1
 
 Explore an interconnected map, with multiple traversal routes between self contained rooms / zones. Backtrack through the map to return to safe zones. Express player skill through map knowledge. Areas are sometimes gated with fog gates or heavy doors that take the character some time to push through. Drop collected souls on death, and need to return to that same spot on the map to collect them. Map knowledge is rewarded.
 
@@ -42,4 +42,4 @@ Explore and back-track through a maze-like environment, occasionally without the
 
 ## Characters
 
-Big ol' question mark.
+TODO

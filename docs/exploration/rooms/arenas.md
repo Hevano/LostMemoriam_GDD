@@ -8,11 +8,10 @@ Patrol paths are (invisible) spline loops that are placed around the room, and u
 
 Enemy spawn locations that are used in [encounter generation](../../combat/encounter-generation.md) to place enemies when the player enters the room, and to spawn them later as the encounter progresses. Each arena has exactly 10 different enemy spawn locations.
 
-
-
 ## Drop Locations
 
 Drop locations are points where items and memories can spawn.
 
 ## Room Design Guidelines
 
+Rooms should be a mix of open areas with a few chokepoints to force the player into proximity with enemies.

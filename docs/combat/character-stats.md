@@ -44,3 +44,4 @@ Experiment with the following:
 
 - Should stat bonuses have diminishing returns?
 - What is an appropriate minimum value for each stat?
+- Should these stats be left independent, or grouped into attributes?

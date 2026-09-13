@@ -1,8 +1,8 @@
-Each memory has an adrenaline cost to cast. When casted, they apply a temporary buff or execute a special attack
+Each memory has an adrenaline cost to cast. When cast, they apply a temporary buff or execute a special attack.
 
-- There are 10 slots for memories
-- Each memory can be equipped by pressing keys 0-9
-- While equipped, memory can be cast, if the player has the required adrenaline stored
+- There are 10 slots for memories.
+- Each memory can be equipped by pressing keys 0-9.
+- While equipped, memory can be cast, if the player has the required adrenaline stored.
 
 
 ### Memory Effects
