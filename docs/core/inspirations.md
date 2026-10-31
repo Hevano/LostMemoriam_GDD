@@ -26,6 +26,10 @@ Man-made environments, especially places associated with passage or temporary us
 
 As the player raises their insight, certain aspects of the environment change or become visible where they were previously hidden.
 
+### Mama's Sleeping Angels
+
+Batshit insane low-poly environments.
+
 ## Gameplay
 
 ### Boomer Shooters (Genre)

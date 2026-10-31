@@ -7,3 +7,7 @@ Ladders allow the player to access higher and lower areas of a room. While climb
 ## Crates
 
 Crates block player movement, but can be destroyed when hit by attacks or spells. They can be placed in rooms to block certain routes. When destroyed, they alert nearby enemies of the player's presence. Crates respawn when the player leaves the room.
+
+## Dark Pits
+
+Holds in the ground so deep that no light reaches the bottom. If the player falls into one, they immediately lose a life bar, take a trauma, and are respawned back into the room.

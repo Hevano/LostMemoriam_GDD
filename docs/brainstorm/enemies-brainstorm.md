@@ -1,0 +1,3 @@
+- boomer-style enemy the explodes after a brief delay when killed
+    - If the player kills them in the melee, they have to quickly retreat or be caught in the blast
+    - Perhaps this damage can apply to other enemies, letting the player lure the enemy into a crowd before detonating them

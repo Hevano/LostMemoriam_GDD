@@ -32,7 +32,7 @@ nav:
     - Punch: ./combat/punch.md
     - Casting Spells: ./combat/casting-spells.md
     - Character Stats: ./combat/character-stats.md
-    - Trauma: ./combat/trauma.md
+    - Health and Trauma: ./combat/health-and-trauma.md
     - Death: ./combat/death.md
     - Enemies:
       - Enemies: ./combat/enemies/enemy-basics.md
@@ -59,12 +59,17 @@ nav:
     - Conversations: ./dialogue/conversations.md
     - Memory Deduction: ./dialogue/memory-deduction.md
     - Affinity: ./dialogue/affinity.md
+    - External Monologue: ./dialogue/external-monologue.md
   - Misc:
     - Tutorial: ./misc/tutorial.md
     - Saving And Loading: ./misc/saving-and-loading.md
+    - Design Risks: ./misc/design-risks.md
     - Audio: ./misc/audio.md
     - Audience: ./misc/audience.md
+    - Difficulty Tuning: ./misc/difficulty-tuning.md
+    - Game Length: ./misc/game-length.md
   - Brainstorm:
     - Memory Brainstorm: ./brainstorm/memory-brainstorm.md
     - Environment Brainstorm: ./brainstorm/environment-brainstorm.md
     - Character Brainstorm: ./brainstorm/character-brainstorm.md
+    - Enemy Brainstorm: ./brainstorm/enemy-brainstorm.md
