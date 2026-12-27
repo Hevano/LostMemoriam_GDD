@@ -10,7 +10,7 @@ Incoming damage is relatively high i.e. 2-4 hits will deplete a health bar. If b
 
 ### Fall Damage
 
-The player does not take any damage from falling from high places, but does gain trauma from falling into [dark pits](../exploration/dynamic-features.md#dark-pits).
+The player does not take any damage from falling from high places, but does lose a health bar from falling into [dark pits](../exploration/dynamic-features.md#dark-pits).
 
 ## Trauma
 

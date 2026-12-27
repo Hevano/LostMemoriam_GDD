@@ -1,4 +1,4 @@
-Enemies are spawned during combat encounters, and serve as an obstacle for the player to defeat or evade while navigating the [combat arena room](../../exploration/rooms/arenas.md).
+Enemies are spawned during combat encounters, and serve as an obstacle for the player to defeat or evade while navigating a [combat arena room](../../exploration/rooms/arenas.md).
 
 ## Enemy Stats
 
@@ -21,7 +21,7 @@ On of the primary ways the player can avoid taking damage is to keep enemies in 
 
 ### Hit Stun
 
-When the player deals damage to an enemy, they take an amount of hitstun equivalent to the damage they took (modified by the player's hitstun attribute). While this hitstun value is greater than the enemy's stun resistance, the enemy cannot move or attack. Hitstun decays passively over time, based on the enemy's stun recovery.
+When the player deals damage to an enemy, they take an amount of hitstun equivalent to the damage they took (modified by the player's [hitstun attribute](../character-stats.md)). While this hitstun value is greater than the enemy's stun resistance, the enemy cannot move or attack. Hitstun decays passively over time, based on the enemy's stun recovery.
 
 ### Parry Stun
 

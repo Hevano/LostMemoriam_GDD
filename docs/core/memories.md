@@ -18,6 +18,6 @@ Memories are the core element of the game, and serve several purposes in combat,
 
 ## Methodology
 - We can brainstorm a bunch of memory ideas and then survey which ones ppl find the most relatable
-- *Memory names should always be written in the form of the event, while avoiding nouns that explicitly reference it is an event taking place.*
+- *Memory names should always be written in the form of the event, while avoiding nouns that explicitly reference it is an event taking place. See [memory brainstorm](../brainstorm/memory-brainstorm.md) for examples.*
 - *Memory names should be in present tense.*
 

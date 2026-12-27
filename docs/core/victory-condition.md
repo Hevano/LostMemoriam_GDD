@@ -5,6 +5,6 @@ To win the game, the player must collect and return all memories to at least one
 ## Deadline
 
 - Mechanically, the game over state is triggered when the player dies / rests too many times.
-- Narratively, We could  say that the world is breaking apart, and dynamically change props to reflect that
+- Narratively, we could  say that the world is breaking apart, and dynamically change props to reflect that
     - Communicating this to the player is vital
-- We could dynamically remove connections between a few rooms, and replace thems with connectons to [void rooms](../exploration/rooms/void.md)
+- We could dynamically remove connections between a few rooms, and replace them with connections to [void rooms](../exploration/rooms/void.md)

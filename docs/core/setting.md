@@ -9,4 +9,4 @@ The core mystery of the setting is the nature of it's reality, which the NPCs ha
 - A shared dream
 - The river Styxx from greek mythology
 
-There are pieces of evidence pointing to each of these theories, but no definitive proof can be found in-game.
+There are pieces of evidence pointing to each of these theories, but no definitive proof can be found in-game. The only core truth is that this reality can be escaped by recovering one's memories, and failure to do so will eventually lead to your demise.

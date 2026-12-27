@@ -9,7 +9,7 @@ Monologue lines are kept in a priority queue, and in-game events (dialogue, memo
 ## Risks
 This feature is highly experimental and super risky. It should be prototyped early and cut if it doesn't work. Some of the risks are:
 
-- Low res filter could make the 
+- Low res / PSX filter could make the text unreadable
 - Increases the scope of writing required
 - There could be dissonance between what the player's thoughts are and what the player character's monologue is showing
 - It could feel hand-holdy or clumsy

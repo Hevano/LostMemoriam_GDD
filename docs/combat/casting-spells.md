@@ -3,6 +3,7 @@ Each memory has an adrenaline cost to cast. When cast, they apply a temporary bu
 - There are 10 slots for memories.
 - Each memory can be equipped by pressing keys 0-9.
 - While equipped, memory can be cast, if the player has the required adrenaline stored.
+- After being cast several times, a memory becomes "cherished", which increases the rewards for returning it to it's owner.
 
 
 ### Memory Effects

@@ -30,7 +30,7 @@ At all points in the game, the player has a chance to be thrown into an encounte
 
 These two variables mix to create 3 possible scenarios:
 
-||Player Weak|Player Strong|
+||Player is Poorly Positioned|Player is Strongly Positioned|
 |---|---|---|
 |**Mild Encounter**|Fair Fight|Power Fantasy|
 |**Difficult Encounter**|Desperate Survival|Fair Fight|
@@ -74,8 +74,8 @@ Players should connect with the experiences or personality of at least one the o
 
 Players need to be able to make accurate predictions about the NPCs, in order to tell which [memory belongs to whom](../dialogue/npcs/npcs.md#memory-owners). To make this achievable:
 
-- Each character should be different from the rest of the cast along a couple of the above dimensions in order to feel unique
-- Characters should fall into commonly used archetypes, 66% tropes, 33% depth
+- Each character should be different from the rest of the cast in multiple different dimensions / perspectives in order to feel unique
+- Characters should fall into commonly used archetypes: (66% tropes, 33% depth)
 
 ### Compelling Mystery
 

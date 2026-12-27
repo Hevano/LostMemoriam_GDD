@@ -30,7 +30,7 @@ To avoid completely overwhelming the player, only a limited number of enemies ca
 	- Desired dynamic: When the player builds adrenaline, they will feel strong, and their enemies will react "intelligently" by respecting that strength and backing off
 	- Desired dynamic: when the player drops adrenaline by casting a spell, the remaining enemies will surge forward
 
-- Charge towards the character when there are a lot of them, and try to flank when there are only a few
+- Charge towards the character when the enemy has a lot of nearby allies, and try to flank when there are only a few
 	- Desired dynamic: A wave of enemies will charge the player, the player picks a few of them off, then the rest scatter
 
 - Enemies should react with increased aggression if they see a player start to pick up a memory or walk through a gate

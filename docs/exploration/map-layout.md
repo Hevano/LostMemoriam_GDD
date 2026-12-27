@@ -17,6 +17,6 @@ The below example could be further refined by detailing which areas correspond t
 
 ## Layout Principles
 
-Since [Safe Rooms](./rooms/rest-stops.md) are checkpoints that allow the player to recover, they should be spaced out. As a rule of thumb, each of them should be seperated by at least 3 [combat arenas](./rooms/arenas.md).
+Since [rest stops](./rooms/rest-stops.md) are checkpoints that allow the player to recover, they should be spaced out. As a rule of thumb, each of them should be seperated by at least 3 [combat arenas](./rooms/arenas.md).
 
 The map features several loops as a way for the player to explore alternative routes if they find a room with an encounter that is too difficult for them to face.

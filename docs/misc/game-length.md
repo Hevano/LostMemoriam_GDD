@@ -1,4 +1,9 @@
+# Game Length
+
 If we aim to have a 10hr long game, we should estimate the amount of content we need and how long that content will take to get through.
+
+
+# Warning! Napkin Math!
 
 ## Key Findings
 - In terms of game time, I am estimating 65% combat, 25% Exploration, 10% Dialogue
@@ -31,7 +36,7 @@ If we aim to have a 10hr long game, we should estimate the amount of content we 
     - Implies an arena takes 6.4 minutes to explore completely
     - 552.5 - 154.7 = 397.8 minutes spent in combat
     - 397.8 / 85 = 6.68 mins of combat per arena
-    - Assuming enemies take 20 on avg to defeat, each room needs an average of 20 enemies
+    - Assuming enemies take 20s on avg to defeat, each room needs an average of 20 enemies
         - In Doom 206, hell knights have 2000 hp, and the mg is 333 dps, pistol is 50 dps, so ttk between 6s and 40s
         - This 30s includes the time it takes to reach an enemy
         - There is also the time spent reloading / any potential missed shots

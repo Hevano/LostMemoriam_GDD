@@ -1,6 +1,6 @@
 ## Attributes
 
-Each of the following is an attribute that is modified by the character's stats. All attributes range from 0 to 1, and are applied as modifiers to formulas. The amount increased / decreased by a stat change is calculated from a custom curve per attribute. This means that if a stat effects 2 attributes, a given increase in rank for that stat may benefit one attribute more than the other. This can allow us to tune the rank increases so they feel more significant.
+Each of the following is an attribute that is modified by the character's stats. All attributes range from 0 to 1, and are applied as modifiers to formulas.
 
 - Base Damage Modifer
 - Melee Damage Modifier
@@ -38,7 +38,9 @@ Each of the following is an attribute that is modified by the character's stats.
 
 ## Stats
 
-The above attributes are grouped into 10 different stats. Each stat has a rank from 0-8, and the player begins with 1 in each stat. The stats are organized as follows:
+The above attributes are grouped into 10 different stats. Each stat has a rank from 0-8, and the player begins with 1 in each stat. The amount an attribute is increased / decreased by a stat change is calculated from a custom curve per attribute. This means that if a stat effects 2 attributes, a given increase in rank for that stat may benefit one attribute more than the other. This can allow us to tune the rank increases so they feel more significant.
+
+The stats are organized as follows:
 
 Athletics
 - Move speed

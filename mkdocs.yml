@@ -50,9 +50,9 @@ nav:
     - Character Spawn Rotation: ./exploration/character-spawn-rotation.md
     - Mental Map: ./exploration/mental-map.md
     - Items: ./exploration/items.md
-    - Non-Euclidean Features: ./exploration/non-euclidean-features.md
-    - Dynamic Features: ./exploration/dynamic-features
+    - Dynamic Features: ./exploration/dynamic-features.md
     - Conditional Props: ./exploration/conditional-props.md
+    - Level Design Rules: ./exploration/level-design-rules.md
   - Dialogue:
     - Player Character: ./dialogue/player-character.md
     - Non-Player Characters: ./dialogue/npcs/npcs.md
@@ -62,9 +62,9 @@ nav:
     - External Monologue: ./dialogue/external-monologue.md
   - Misc:
     - Tutorial: ./misc/tutorial.md
+    - Progression: ./misc/progression.md
     - Saving And Loading: ./misc/saving-and-loading.md
     - Design Risks: ./misc/design-risks.md
-    - Audio: ./misc/audio.md
     - Audience: ./misc/audience.md
     - Difficulty Tuning: ./misc/difficulty-tuning.md
     - Game Length: ./misc/game-length.md
@@ -72,4 +72,5 @@ nav:
     - Memory Brainstorm: ./brainstorm/memory-brainstorm.md
     - Environment Brainstorm: ./brainstorm/environment-brainstorm.md
     - Character Brainstorm: ./brainstorm/character-brainstorm.md
-    - Enemy Brainstorm: ./brainstorm/enemy-brainstorm.md
+    - Enemy Brainstorm: ./brainstorm/enemies-brainstorm.md
+    - Audio Brainstorm ./brainstorm/audio-brainstorm.md

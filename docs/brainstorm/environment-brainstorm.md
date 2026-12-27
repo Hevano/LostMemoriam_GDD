@@ -13,3 +13,5 @@
 - bottom of a pool, surface of the water looks silvery and reflective, caustics shine and dance on the floor
 - trainyard with constant train traffic the player has to dodge
 - massive amounts of escalators, crisscrossing back and forth. Dropping down just drops you back up top.
+- the same room repeated multiple times, getting progressively more destroyed
+- Skyscrappers that are so tall they disappear into the clouds
