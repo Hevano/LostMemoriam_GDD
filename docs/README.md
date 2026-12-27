@@ -1,6 +1,6 @@
-# Welcome to MkDocs
+# Welcome to the GDD.
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Get started [here](../docs/core/elevator-pitch.md). For full documentation on MKDocs, visit [mkdocs.org](https://www.mkdocs.org).
 
 ## Commands
 
@@ -17,6 +17,8 @@ For full documentation visit [mkdocs.org](https://www.mkdocs.org).
         ...       # Other markdown pages, images and other files.
 
 
-### How Hot is This Reload?
-Pretty hot!  
-Or not?
+### Why MkDocs for a GDD?
+- Easy linking between pages
+- Break down concepts into isolated pages, rather than single massive wall of text (Hopefully easier to read)
+- Easily link from outside sources to specific sections / pages hosted on github pages
+- Track changes on git 
